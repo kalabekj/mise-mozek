@@ -1,0 +1,114 @@
+@media (max-width: 900px) {
+  .world-grid {
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+  }
+  .world-card { min-height: 220px; }
+  .teacher-layout { grid-template-columns: 180px 1fr; }
+  .mission-intro { grid-template-columns: 1fr; }
+  .intro-photo { min-height: 210px; max-height: 240px; }
+  .password-intro, .network-intro { grid-template-columns: 1fr; }
+  .password-intro-art, .network-intro-art { min-height: 210px; max-height: 240px; }
+}
+
+@media (max-width: 600px) {
+  .screen { padding: 1rem; }
+  .screen-header { margin-bottom: 1rem; }
+  .setup-screen h1 { font-size: 2.8rem; }
+  .setup-card { width: 100%; padding: .9rem; }
+  .grade-grid { grid-template-columns: repeat(4, 1fr); }
+  .world-grid { grid-template-columns: 1fr; gap: .75rem; }
+  .world-card { min-height: 150px; }
+  .world-icon { width: 56px; height: 56px; }
+  .mission-card {
+    grid-template-columns: 56px 1fr;
+  }
+  .mission-marker { width: 52px; height: 52px; }
+  .mission-card button { grid-column: 1 / -1; }
+  .answer-list { grid-template-columns: 1fr; }
+  .question-card { min-height: 0; }
+  .question-actions, .result-actions { flex-direction: column; }
+  .question-actions button, .result-actions button { width: 100%; }
+  .continue-button { margin-left: 0; }
+  .question-layout { grid-template-columns: 1fr; }
+  .question-scene { min-height: 180px; transform: none; }
+  .question-art { min-height: 0; max-height: none; }
+  .scene-nora { width: 52px; height: 74px; }
+  .teacher-layout { grid-template-columns: 1fr; height: auto; max-height: none; }
+  .teacher-sidebar { display: none; }
+  .teacher-toolbar { flex-wrap: wrap; }
+  .teacher-toolbar label { width: 100%; }
+  .teacher-toolbar select { width: 100%; }
+  .teacher-toolbar button { flex: 1; }
+  .question-row { grid-template-columns: 1fr; }
+  .form-pair { grid-template-columns: 1fr; gap: 0; }
+  .question-row-actions { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .question-row-actions button { padding: .55rem; }
+  .room-hud { align-items: flex-start; }
+  .room-stats { flex-wrap: wrap; justify-content: flex-end; font-size: .8rem; }
+  .room-stats > span { padding: .4rem .55rem; }
+  .room-progress { overflow-x: auto; }
+  .room-progress span { min-width: 74px; }
+  .email-room { grid-template-columns: 1fr; }
+  .password-room-layout { grid-template-columns: 1fr; }
+  .password-room-layout .nora-panel, .password-room-layout .security-display,
+  .password-room-layout .vault-terminal, .password-room-layout .room-feedback,
+  .password-room-layout .room-controls { grid-column: 1; grid-row: auto; }
+  .vault-terminal { transform: none; }
+  .vault-account-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vault-choices { grid-template-columns: 1fr; }
+  .phrase-word-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .network-room-layout { grid-template-columns: 1fr; }
+  .network-room-layout .nora-panel, .network-room-layout .security-display,
+  .network-room-layout .network-terminal, .network-room-layout .room-feedback,
+  .network-room-layout .room-controls { grid-column: 1; grid-row: auto; }
+  .network-terminal { transform: none; }
+  .network-timeline, .network-choice-list { grid-template-columns: 1fr; }
+  .network-event { grid-template-columns: 48px 1fr; }
+  .network-briefing { align-items: flex-start; }
+  .network-briefing img { flex-basis: 54px; width: 54px; height: 68px; }
+  .data-intro { grid-template-columns: 1fr; }
+  .data-intro-art { min-height: 210px; max-height: 240px; }
+  .data-room-layout { grid-template-columns: 1fr; }
+  .data-room-layout .nora-panel, .data-room-layout .security-display,
+  .data-room-layout .data-terminal, .data-room-layout .room-feedback,
+  .data-room-layout .room-controls { grid-column: 1; grid-row: auto; }
+  .data-terminal { transform: none; }
+  .backup-grid, .data-choice-list { grid-template-columns: 1fr; }
+  .incident-intro, .final-intro { grid-template-columns:1fr; }
+  .incident-intro-art { min-height:210px; max-height:240px; }
+  .final-orbit { min-height:220px; }
+  .incident-room-layout, .final-room-layout { grid-template-columns:1fr; }
+  .incident-room-layout .nora-panel, .incident-room-layout .security-display,
+  .incident-room-layout .incident-terminal, .incident-room-layout .room-feedback,
+  .incident-room-layout .room-controls, .final-room-layout .nora-panel,
+  .final-room-layout .security-display, .final-room-layout .final-terminal,
+  .final-room-layout .room-feedback, .final-room-layout .room-controls { grid-column:1; grid-row:auto; }
+  .incident-terminal, .final-terminal { transform:none; }
+  .nora-panel, .security-display, .email-terminal, .room-feedback, .room-controls { grid-column: 1; grid-row: auto; }
+  .email-terminal { transform: none; }
+  .email-meta { grid-template-columns: 1fr; gap: .3rem; }
+  .room-controls { flex-direction: column; }
+  .room-controls button { width: 100%; }
+  .intro-actions { flex-direction: column; }
+  .intro-actions button { width: 100%; }
+  .matching-exercise { grid-template-columns: 1fr; }
+  .classification-exercise { grid-template-columns: 1fr; }
+  .nora-briefing { align-items: flex-start; }
+  .nora-portrait { flex-basis: 54px; width: 54px; height: 68px; }
+  .result-nora { top: 3.5rem; right: 1rem; width: 48px; height: 70px; opacity: .48; }
+  .question-card-chrome { font-size: .56rem; }
+}
+
+@media (max-height: 700px) and (min-width: 601px) {
+  .screen { padding-top: 1rem; padding-bottom: 1rem; }
+  .setup-screen .hero-orb { width: 72px; margin-bottom: .6rem; }
+  .setup-screen h1 { font-size: 3rem; }
+  .subtitle { margin-bottom: .75rem; }
+  .setup-card { padding: .75rem; }
+  fieldset { margin-bottom: .75rem; }
+  .phishing-room { padding-top: .8rem; padding-bottom: .8rem; }
+  .email-room { gap: .55rem; }
+  .nora-panel { padding: .55rem .8rem; }
+  .security-display { min-height: 180px; padding: .75rem; }
+}

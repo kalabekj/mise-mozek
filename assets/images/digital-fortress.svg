@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Digitální pevnost</title>
+  <desc id="desc">Ilustrace futuristické pevnosti chráněné kyberštítem.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#091a42"/><stop offset="1" stop-color="#164b78"/></linearGradient>
+    <linearGradient id="shield"><stop stop-color="#67e6e4" stop-opacity=".9"/><stop offset="1" stop-color="#2a84a8" stop-opacity=".15"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <g fill="#58cfd2" opacity=".18"><circle cx="95" cy="84" r="3"/><circle cx="165" cy="130" r="2"/><circle cx="700" cy="72" r="3"/><circle cx="750" cy="210" r="2"/></g>
+  <path d="M400 78l198 72v190l-198 72-198-72V150z" fill="#0b3157" stroke="#68dfe1" stroke-width="8"/>
+  <path d="M400 122l157 57v134l-157 57-157-57V179z" fill="#10284e" stroke="#174e76" stroke-width="5"/>
+  <path d="M400 126l125 46v125l-125 46-125-46V172z" fill="url(#shield)" stroke="#72edec" stroke-width="4"/>
+  <circle cx="400" cy="258" r="44" fill="#091a42" stroke="#85f3f0" stroke-width="7"/>
+  <path d="M400 226v64M368 258h64" stroke="#85f3f0" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#091a42" stroke="#55ccd0" stroke-width="4"><rect x="170" y="182" width="70" height="188"/><rect x="560" y="182" width="70" height="188"/></g>
+  <path d="M0 430h800v70H0z" fill="#07152f"/>
+</svg>

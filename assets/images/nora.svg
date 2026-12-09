@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-labelledby="title desc">
+  <title id="title">NORA</title>
+  <desc id="desc">Holografická asistentka s přátelským výrazem.</desc>
+  <defs>
+    <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#bffcff"/><stop offset="1" stop-color="#6b9bff"/></linearGradient>
+    <linearGradient id="face" x2="0" y2="1"><stop stop-color="#eaffff"/><stop offset="1" stop-color="#91d8ee"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#62eeeb" stop-opacity=".42"/><stop offset="1" stop-color="#62eeeb" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="120" cy="248" rx="100" ry="25" fill="url(#glow)"/>
+  <path d="M37 273c4-48 38-71 83-71s79 23 83 71z" fill="#143d75" stroke="#73e8e7" stroke-width="5"/>
+  <path d="M73 105c0-47 21-74 49-74 37 0 54 32 48 78l-8 64c-4 23-22 39-43 39s-39-16-43-39z" fill="url(#hair)" stroke="#9cf5ef" stroke-width="4"/>
+  <path d="M82 103c0-27 14-45 38-45 29 0 44 24 39 55l-7 51c-3 17-17 29-34 29s-31-12-34-29z" fill="url(#face)"/>
+  <path d="M75 101c5-43 24-64 50-64 22 0 40 14 49 40-14-6-27-15-34-27-12 21-31 34-65 37z" fill="#b9ffff" stroke="#86edec" stroke-width="4"/>
+  <path d="M96 124h4M139 124h4" stroke="#176f9c" stroke-width="8" stroke-linecap="round"/>
+  <path d="M108 153c8 7 17 7 25 0" fill="none" stroke="#298eb0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M65 122c-11 0-17 8-17 18s8 18 19 18M175 122c11 0 17 8 17 18s-8 18-19 18" fill="none" stroke="#6fe6e5" stroke-width="6"/>
+  <circle cx="47" cy="140" r="6" fill="#eaffff"/><circle cx="193" cy="140" r="6" fill="#eaffff"/>
+  <path d="M107 203v24l13 11 13-11v-24" fill="#76dce7" stroke="#b8ffff" stroke-width="4"/>
+  <path d="M73 240l47 23 47-23" fill="none" stroke="#74e6e3" stroke-width="4" opacity=".8"/>
+</svg>

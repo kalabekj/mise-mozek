@@ -1,0 +1,56 @@
+[
+  {
+    "id": "words",
+    "name": "Království slov",
+    "subject": "Český jazyk",
+    "status": "locked",
+    "icon": "A",
+    "image": "./assets/images/words.svg",
+    "photo": "./assets/photos/library.jpg"
+  },
+  {
+    "id": "numbers",
+    "name": "Město čísel",
+    "subject": "Matematika",
+    "status": "locked",
+    "icon": "123",
+    "image": "./assets/images/numbers.svg",
+    "photo": null
+  },
+  {
+    "id": "continent",
+    "name": "Ztracený kontinent",
+    "subject": "Zeměpis",
+    "status": "locked",
+    "icon": "MAP",
+    "image": "./assets/images/continent.svg",
+    "photo": "./assets/photos/world-map.jpg"
+  },
+  {
+    "id": "laboratory",
+    "name": "Tajná laboratoř",
+    "subject": "Přírodověda",
+    "status": "locked",
+    "icon": "TEST",
+    "image": "./assets/images/laboratory.svg",
+    "photo": "./assets/photos/laboratory.jpg"
+  },
+  {
+    "id": "time",
+    "name": "Brána času",
+    "subject": "Dějepis",
+    "status": "locked",
+    "icon": "CAS",
+    "image": "./assets/images/time.svg",
+    "photo": null
+  },
+  {
+    "id": "digital-fortress",
+    "name": "Digitální pevnost",
+    "subject": "Informatika",
+    "status": "available",
+    "icon": "D",
+    "image": "./assets/images/digital-fortress.svg",
+    "photo": "./assets/photos/server-room.jpg"
+  }
+]

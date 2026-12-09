@@ -1,0 +1,27 @@
+body[data-theme="fantasy"] .app-shell {
+  background: radial-gradient(circle at 80% 20%, rgba(220, 180, 76, .12), transparent 28rem),
+    linear-gradient(145deg, #102919, #1b3c25);
+}
+body[data-theme="fantasy"] .eyebrow, body[data-theme="fantasy"] .subtitle { color: #e6c76b; }
+body[data-theme="fantasy"] .hero-orb, body[data-theme="fantasy"] .world-icon,
+body[data-theme="fantasy"] .mission-marker { background: #ddb958; border-color: #f1d789; }
+
+body[data-theme="minimal"] {
+  color: #18212b;
+  background: #f5f7fa;
+}
+body[data-theme="minimal"] .app-shell {
+  background: #f5f7fa;
+}
+body[data-theme="minimal"] .setup-card,
+body[data-theme="minimal"] .world-card,
+body[data-theme="minimal"] .mission-card {
+  color: #18212b;
+  background: #fff;
+  border: 1px solid #ccd5df;
+  box-shadow: 0 10px 30px rgba(35, 55, 75, .08);
+}
+body[data-theme="minimal"] .eyebrow,
+body[data-theme="minimal"] .subtitle,
+body[data-theme="minimal"] .world-subject,
+body[data-theme="minimal"] .mission-card p { color: #4d5e70; }

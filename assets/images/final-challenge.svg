@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs><radialGradient id="r"><stop stop-color="#99fff3"/><stop offset=".22" stop-color="#35bbcc"/><stop offset=".7" stop-color="#0a2a49"/><stop offset="1" stop-color="#06101f"/></radialGradient></defs>
+  <rect width="1600" height="900" fill="#06101f"/>
+  <circle cx="800" cy="420" r="390" fill="url(#r)" opacity=".75"/>
+  <g fill="none" stroke="#b0fff5" stroke-width="5" opacity=".7">
+    <circle cx="800" cy="420" r="300"/><circle cx="800" cy="420" r="220"/><circle cx="800" cy="420" r="140"/>
+  </g>
+  <g fill="#09172d" stroke="#7ae8e4" stroke-width="6" stroke-linejoin="round">
+    <path d="M800 150l150 85v170l-150 85-150-85V235z"/><path d="M800 490l150 85v170l-150 85-150-85V575z"/>
+  </g>
+  <g fill="#d5fff8" font-family="monospace" font-weight="700" text-anchor="middle">
+    <text x="800" y="300" font-size="44">DIGITÁLNÍ</text><text x="800" y="355" font-size="38">PEVNOST</text>
+    <text x="800" y="650" font-size="30">◆ ◆ ◆ ◆ ◆</text>
+  </g>
+  <text x="800" y="820" fill="#bdeef1" font-family="monospace" font-size="30" text-anchor="middle" letter-spacing="12">PROTOKOL AKTIVOVÁN</text>
+</svg>

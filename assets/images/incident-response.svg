@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09172e"/><stop offset=".65" stop-color="#123452"/><stop offset="1" stop-color="#07111f"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#9ffff3"/><stop offset=".35" stop-color="#4ccbd4"/><stop offset="1" stop-color="#1d6682" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#6fdde7" stroke-width="2"><path d="M0 180h1600M0 360h1600M0 540h1600M0 720h1600M200 0v900M400 0v900M600 0v900M800 0v900M1000 0v900M1200 0v900M1400 0v900"/></g>
+  <ellipse cx="800" cy="430" rx="330" ry="330" fill="url(#core)" opacity=".25"/>
+  <g fill="none" stroke="#78e1e5" stroke-width="8">
+    <circle cx="800" cy="430" r="220"/><circle cx="800" cy="430" r="160"/><circle cx="800" cy="430" r="105"/>
+  </g>
+  <g fill="#0d2a45" stroke="#78e1e5" stroke-width="5">
+    <rect x="260" y="250" width="300" height="360" rx="28"/><rect x="1040" y="250" width="300" height="360" rx="28"/>
+  </g>
+  <g fill="#aefcf2" font-family="monospace" text-anchor="middle">
+    <text x="410" y="365" font-size="42">RESP</text><text x="410" y="420" font-size="26">IZOLACE</text>
+    <text x="1190" y="365" font-size="42">LOG</text><text x="1190" y="420" font-size="26">DŮKAZY</text>
+  </g>
+  <g fill="#78e1e5" filter="url(#none)">
+    <path d="M800 280l75 130-75 130-75-130z" opacity=".9"/><circle cx="800" cy="410" r="28" fill="#d8fff8"/>
+  </g>
+  <text x="800" y="690" fill="#bdeef1" font-family="monospace" font-size="34" text-anchor="middle" letter-spacing="8">INCIDENT CONTROL</text>
+</svg>

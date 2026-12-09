@@ -1,0 +1,50 @@
+[
+  {
+    "id": "phishing-detection",
+    "world": "digital-fortress",
+    "name": "Útok na školní síť",
+    "status": "available",
+    "description": "Rozpoznáš digitální past a ochráníš školní účet.",
+    "prerequisite": null
+  },
+  {
+    "id": "password-security",
+    "world": "digital-fortress",
+    "name": "Tajemný přístup",
+    "status": "locked",
+    "description": "Ověříš slabá hesla a sestavíš bezpečnou přístupovou frázi.",
+    "prerequisite": "phishing-detection"
+  },
+  {
+    "id": "network-defense",
+    "world": "digital-fortress",
+    "name": "Síťové centrum",
+    "status": "locked",
+    "description": "Vyhodnotíš síťové události a oddělíš podezření od důkazu.",
+    "prerequisite": "password-security"
+  },
+  {
+    "id": "data-recovery",
+    "world": "digital-fortress",
+    "name": "Datový archiv",
+    "status": "locked",
+    "description": "Prověříš zálohy a zvolíš bezpečný postup obnovy.",
+    "prerequisite": "network-defense"
+  },
+  {
+    "id": "incident-response",
+    "world": "digital-fortress",
+    "name": "Bezpečnostní velín",
+    "status": "locked",
+    "description": "Sestavíš odpovědnou reakci na simulovaný incident.",
+    "prerequisite": "data-recovery"
+  },
+  {
+    "id": "final-challenge",
+    "world": "digital-fortress",
+    "name": "Aktivace Digitální pevnosti",
+    "status": "locked",
+    "description": "Spojíš získané znalosti v závěrečné výzvě.",
+    "prerequisite": "incident-response"
+  }
+]

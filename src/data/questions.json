@@ -1,0 +1,109 @@
+[
+  {
+    "id":"CYBER-001","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":1,"type":"single-choice",
+    "title":"Podezřelá zpráva","question":"Dostal(a) jsi e-mail: „Tvůj účet bude smazán. Klikni nyní a zadat heslo.“ Co uděláš?",
+    "answers":[{"id":"A","text":"Otevřu odkaz a zadám heslo."},{"id":"B","text":"Zprávu ověřím jiným důvěryhodným kanálem."},{"id":"C","text":"Přepošlu zprávu všem ve třídě."}],
+    "correctAnswers":["B"],"explanation":"Podezřelý e-mail ověř samostatně přes známou adresu školy, webovou stránku nebo telefon, nikoli přes odkaz v zprávě.","hint":"Spěchací výzva k heslu bývá znakem phishingu.","points":100,"timeLimit":null,"skills":["kritické myšlení","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-002","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":1,"type":"multi-choice",
+    "title":"Tři signály podvodu","question":"Vyber všechny červené signály podezřelého e-mailu:",
+    "answers":[{"id":"A","text":"Nápadně spěchající výzva"},{"id":"B","text":"Neznámý odkaz"},{"id":"C","text":"Podepsaný oddělením školy"},{"id":"D","text":"Chybná adresa odesílatele"}],
+    "correctAnswers":["A","B","D"],"explanation":"Spěchání, neznámé odkazy a nesoulad adresy odesílatele jsou typické signály podvodu.","hint":"Podepsaný text neprokáže pravost odesílatele.","points":100,"timeLimit":null,"skills":["kritické myšlení","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-003","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":2,"type":"ordering",
+    "title":"Bezpečný postup","question":"Seřaď kroky po podezřelém e-mailu od prvního:",
+    "answers":[{"id":"1","text":"Neotvírat podezřelý odkaz"},{"id":"2","text":"Nahlásit zprávu správci"},{"id":"3","text":"Ověřit situaci přes známý kanál"},{"id":"4","text":"Po ověření zprávu smazat"}],
+    "correctAnswers":["1","2","3","4"],"explanation":"Nejprve přerušíš rizikovou cestu, nahlásíš incident a teprve ověříš situaci důvěryhodně.","hint":"Začni kroky, které nejrychleji zabrání kliknutí.","points":100,"timeLimit":null,"skills":["řešení problémů","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-004","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":2,"type":"fill-text",
+    "title":"Tajná fráze","question":"Doplň pojem: Podvodná zpráva, která se snaží ukrást přihlašovací údaje, se nazývá __________.",
+    "correctAnswers":["phishing"],"explanation":"Phishing je podvodná snaha získat údaje pomocí falešné, důvěryhodně působící komunikace.","hint":"Anglický výraz začíná na „phi“.","points":100,"timeLimit":null,"skills":["čtenářská gramotnost","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-005","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":2,"type":"single-choice",
+    "title":"Rozhodnutí po telefonu","question":"Neznámý volající tvrdí, že je z IT a chce heslo. Co je správné?",
+    "answers":[{"id":"A","text":"Heslo sdělím, protože mluví odborně."},{"id":"B","text":"Heslo nesdělím a zavolám známému školnímu číslu."},{"id":"C","text":"Pošlu mu heslo přes zprávu."}],
+    "correctAnswers":["B"],"explanation":"Poctivý správce heslo nikdy nepožaduje. Identitu ověř přes oficiální kanál.","hint":"Odhlaš požadavek a ověř volajícího přes známé číslo.","points":100,"timeLimit":null,"skills":["kritické myšlení","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-006","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":2,"type":"multi-choice",
+    "title":"Ochrana účtu","question":"Které kroky po incidentu pomáhají chránit účet?",
+    "answers":[{"id":"A","text":"Změnit heslo"},{"id":"B","text":"Zapnout vícefaktorové ověření"},{"id":"C","text":"Poslat heslo třídě"},{"id":"D","text":"Nahlásit incident"}],
+    "correctAnswers":["A","B","D"],"explanation":"Změna hesla, vícefaktorové ověření a nahlášení incidentu snižují riziko dalšího zneužití.","hint":"Myšlenka: zamez přístup, přidej další kontrolu, požádej o pomoc.","points":100,"timeLimit":null,"skills":["řešení problémů","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-007","world":"digital-fortress","mission":"password-security","grade":7,"difficulty":2,"type":"single-choice",
+    "title":"Síla hesla","question":"Které heslo je nejsilnější?",
+    "answers":[{"id":"A","text":"ahoj123"},{"id":"B","text":"Karel2026"},{"id":"C","text":"M!sto7-KnihA-Slunce"}],
+    "correctAnswers":["C"],"explanation":"Dlouhá jedinečná přístupová fráze s více typy znaků je odolnější než krátké heslo ze slov.","hint":"Dlouhá a jedinečná fráze bývá lepší.","points":100,"timeLimit":null,"skills":["matematické uvažování","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-008","world":"digital-fortress","mission":"password-security","grade":7,"difficulty":2,"type":"fill-text",
+    "title":"Druhý faktor","question":"Doplň metodu: Přihlášení ověřené heslem i jednorázovým kódem se nazývá vícefaktorové __________.",
+    "correctAnswers":["ověření"],"explanation":"Vícefaktorové ověření kombinuje více nezávislých způsobů potvrzení identity.","hint":"Slovo začíná na „ově“.","points":100,"timeLimit":null,"skills":["číselné uvažování","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-009","world":"digital-fortress","mission":"password-security","grade":7,"difficulty":2,"type":"ordering",
+    "title":"Vytvoření silné fráze","question":"Seřaď postup vytváření bezpečné přístupové fráze:",
+    "answers":[{"id":"1","text":"Vybrat dlouhou nezávislou frázi"},{"id":"2","text":"Přidat unikátní symboly nebo číslice"},{"id":"3","text":"Použít ji jen pro jeden účet"},{"id":"4","text":"Uložit ji do spravce hesel"}],
+    "correctAnswers":["1","2","3","4"],"explanation":"Dlouhá jedinečná fráze a správce hesel zlepšují bezpečnost bez opakovaného sdílení stejného hesla.","hint":"Začni volbou samotné fráze.","points":100,"timeLimit":null,"skills":["řešení problémů","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-010","world":"digital-fortress","mission":"password-security","grade":7,"difficulty":2,"type":"multi-choice",
+    "title":"Co nikdy nedělat","question":"Vyber nevhodná použití hesla:",
+    "answers":[{"id":"A","text":"Použít stejné heslo všude"},{"id":"B","text":"Sdílet heslo v e-mailu"},{"id":"C","text":"Uložit heslo do správce hesel"},{"id":"D","text":"Psaní hesla na veřejnou tabuli"}],
+    "correctAnswers":["A","B","D"],"explanation":"Opakované nebo sdílené heslo může při jednom průniku ohrozit více účtů.","hint":"Hledej sdílení a opakování.","points":100,"timeLimit":null,"skills":["kritické myšlení","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-011","world":"digital-fortress","mission":"password-security","grade":7,"difficulty":2,"type":"single-choice",
+    "title":"Správce hesel","question":"K čemu slouží správce hesel?",
+    "answers":[{"id":"A","text":"Generuje a bezpečně ukládá jedinečné hesla."},{"id":"B","text":"Posílá hesla všem uživatelům."},{"id":"C","text":"Odstraňuje potřebu ověření."}],
+    "correctAnswers":["A"],"explanation":"Správce hesel pomáhá generovat, ukládat a doplňovat silná jedinečná hesla.","hint":"Hledá se nástroj pro bezpečné ukládání.","points":100,"timeLimit":null,"skills":["digitální kompetence","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-012","world":"digital-fortress","mission":"network-defense","grade":7,"difficulty":3,"type":"single-choice",
+    "title":"Finální rozhodnutí","question":"Útočný e-mail se objevil i po změně hesla. Jaký je nejlepší další krok?",
+    "answers":[{"id":"A","text":"Nahrát kód útoku do veřejného vlákna."},{"id":"B","text":"Odpojit podezřelé zařízení a nahlásit incident."},{"id":"C","text":"Ignorovat všechny e-maily."}],
+    "correctAnswers":["B"],"explanation":"Podezřelé zařízení izoluj a celý incident nahlás odborníkům, aby mohli najít zdroj útoku.","hint":"Chraň síť a vyhledej pomoc.","points":100,"timeLimit":null,"skills":["řešení problémů","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-013","world":"digital-fortress","mission":"network-defense","grade":7,"difficulty":3,"type":"multi-choice",
+    "title":"Obranná sada","question":"Vyber kroky bezpečné odpovědi na útok:",
+    "answers":[{"id":"A","text":"Aktualizovat systém"},{"id":"B","text":"Nahlásit incident"},{"id":"C","text":"Sdílet podezřelý soubor"},{"id":"D","text":"Odpojit zařízení ze sítě"}],
+    "correctAnswers":["A","B","D"],"explanation":"Aktualizace, izolace a nahlášení jsou klíčové kroky bránící šíření a umožňující odbornou reakci.","hint":"Aktualizuj, izoluj, nahlas.","points":100,"timeLimit":null,"skills":["řešení problémů","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-014","world":"digital-fortress","mission":"network-defense","grade":7,"difficulty":3,"type":"ordering",
+    "title":"Reakční plán","question":"Seřaď finální reakční plán:",
+    "answers":[{"id":"1","text":"Odpojit podezřelé zařízení"},{"id":"2","text":"Zaznamenat, co se stalo"},{"id":"3","text":"Nahlásit správci"},{"id":"4","text":"Nezměnit důkazy"}],
+    "correctAnswers":["1","2","3","4"],"explanation":"Nejprve zastavíš šíření, pak uchováš informace a předáš stručný popis správci.","hint":"Izolace je první, důkazy nech beze změn.","points":100,"timeLimit":null,"skills":["digitální kompetence","řešení problémů"]
+  },
+  {
+    "id":"CYBER-015","world":"digital-fortress","mission":"network-defense","grade":7,"difficulty":3,"type":"fill-text",
+    "title":"Poslední heslo","question":"Doplň: Neznámé zprávy od cizích účtů se nemají otevírat a mají se ________. ",
+    "correctAnswers":["nahlásit"],"explanation":"Podezřelou zprávu nahlás do správného kanálu namísto jejího šíření nebo vyhodnocování bez pomoci.","hint":"Začni slovem „nahla“.","points":100,"timeLimit":null,"skills":["čtenářská gramotnost","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-016","world":"digital-fortress","mission":"network-defense","grade":7,"difficulty":3,"type":"single-choice",
+    "title":"Závěrečná kontrola","question":"Který soubor může být bezpečně otevřen?",
+    "answers":[{"id":"A","text":"Neznámý příloha EXE z nečekaného e-mailu"},{"id":"B","text":"Příloha potvrzená přes oficiální kanál"},{"id":"C","text":"Soubor stažený z odkazu ve zprávě"}],
+    "correctAnswers":["B"],"explanation":"Přílohu otevři pouze tehdy, pokud byla nezávisle potvrzena důvěryhodným zdrojem.","hint":"Potvrzení musí přijít mimo podezřelou zprávu.","points":100,"timeLimit":null,"skills":["kritické myšlení","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-017","world":"digital-fortress","mission":"network-defense","grade":7,"difficulty":2,"type":"matching",
+    "title":"Přiřaď událost k reakci","question":"Přiřaď každou síťovou událost k bezpečné reakci:",
+    "answers":[{"id":"A","text":"Neznámé přihlášení"},{"id":"B","text":"Podezřelá příloha"}],
+    "rightAnswers":[{"id":"X","text":"Ověřit zařízení a zprávu"},{"id":"Y","text":"Neotevírat a nahlásit"}],
+    "correctAnswers":["A:X","B:Y"],"explanation":"Neznámé přihlášení ověřujeme a podezřelou přílohu neotevíráme ani nesdílíme.","hint":"Přiřazuj událost k bezpečnému dalšímu kroku.","points":100,"timeLimit":null,"skills":["řešení problémů","kyberbezpečnost"]
+  },
+  {
+    "id":"CYBER-018","world":"digital-fortress","mission":"phishing-detection","grade":7,"difficulty":2,"type":"classification",
+    "title":"Třídění bezpečnostních signálů","question":"Roztřiď položky do kategorií Bezpečné ověření nebo Podezřelý signál:",
+    "answers":[{"id":"A","text":"Kontrola přes známý školní kontakt"},{"id":"B","text":"Nápadný časový nátlak"},{"id":"C","text":"Požadavek na heslo"}],
+    "categories":[{"id":"safe","text":"Bezpečné ověření"},{"id":"risk","text":"Podezřelý signál"}],
+    "correctAnswers":["A:safe","B:risk","C:risk"],"explanation":"Nezávislé ověření je bezpečné; nátlak a žádost o heslo jsou podezřelé signály.","hint":"Nejprve vyber položku a potom vhodnou kategorii.","points":100,"timeLimit":null,"skills":["kritické myšlení","kyberbezpečnost"]
+  }
+]
